@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+  </style>
+</helmet>
+
+<div style="min-height: 100vh; background: #BFB6FF; font-family: 'Mulish', system-ui, sans-serif; color: #10004C; overflow: hidden; position: relative;">
+
+  <!-- NAV -->
+  <header style="display: flex; align-items: center; justify-content: space-between; padding: 20px 40px; max-width: 1400px; margin: 0 auto; gap: 24px;">
+    <div style="display: flex; align-items: center; gap: 12px;">
+      <div style="width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; border: 1.5px dashed rgba(16,0,76,0.5); border-radius: 8px; background-image: repeating-linear-gradient(135deg, rgba(16,0,76,0.10) 0 6px, rgba(16,0,76,0.02) 6px 12px);">
+        <span style="font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 8px; line-height: 1.05; color: rgba(16,0,76,0.85); text-align: center; letter-spacing: 0.2px;">logo.svg</span>
+      </div>
+      <span style="font-size: 27px; font-weight: 700;">Nutricionistas en Costa Rica</span>
+    </div>
+
+    <nav style="display: flex; align-items: center; gap: 30px; margin-left: auto;">
+      <a href="#" style="color: #10004C; text-decoration: none; font-size: 15px; font-weight: 600;"></a>
+      <!-- nav link placeholders — add future links here -->
+      <a href="#" style="color: #10004C; text-decoration: none; font-size: 15px; font-weight: 600;"></a>
+      <a href="#" style="color: #10004C; text-decoration: none; font-size: 15px; font-weight: 600;"></a>
+      <a href="#" style="color: #10004C; text-decoration: none; font-size: 15px; font-weight: 600;"></a>
+      <a href="#" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1.5px solid rgba(16,0,76,0.55); border-radius: 999px; padding: 11px 22px; color: #10004C; text-decoration: none; font-size: 15px; font-weight: 700; text-align: center;">
+        Acceso VIP para Nutri's
+      </a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <main style="position: relative; max-width: 1400px; margin: 0 auto; padding: 70px 40px 90px; display: flex; align-items: center; gap: 48px;">
+    <div style="flex: 1 1 600px; max-width: 760px; position: relative; z-index: 2;">
+      <h1 style="font-size: 42px; line-height: 1.12; font-weight: 800; margin: 0 0 18px; letter-spacing: -0.5px;">¡Aquí está tu nutri!</h1>
+      <p style="font-size: 22px; font-weight: 700; margin: 0 0 34px;">¿Agendamos una cita?</p>
+
+      <!-- SEARCH CARD -->
+      <div style="background: #F3F0FF; border-radius: 20px; padding: 18px; max-width: 760px; box-shadow: 0 18px 40px rgba(0,0,0,0.14);">
+        <!-- toggle -->
+        <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px;">
+        <div style="display: inline-flex; gap: 6px; background: #ffffff; border-radius: 999px; padding: 4px;">
+          <button style="display: inline-flex; align-items: center; gap: 9px; border: none; cursor: pointer; background: #E4E0FB; color: #10004C; border-radius: 999px; padding: 9px 18px; font-family: inherit; font-size: 15px; font-weight: 800; box-shadow: inset 0 2px 4px rgba(16,0,76,0.28); transform: translateY(1px);">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#7370E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="13" height="12" rx="2"></rect><path d="M15 10l6-3v10l-6-3z"></path></svg>
+            Online
+          </button>
+          <button style="display: inline-flex; align-items: center; gap: 9px; border: none; cursor: pointer; background: #ffffff; color: #5A57A8; border-radius: 999px; padding: 9px 18px; font-family: inherit; font-size: 15px; font-weight: 700;" style-hover="background: #E4E0FB; color: #10004C;">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#5A57A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-3M9 9v.01M9 12v.01M9 15v.01M9 18v.01"></path></svg>
+            Visita presencial
+          </button>
+        </div>
+        <div style="display: inline-flex; gap: 6px; background: #ffffff; border-radius: 999px; padding: 4px;">
+          <button style="display: inline-flex; align-items: center; gap: 9px; border: none; cursor: pointer; background: #E4E0FB; color: #10004C; border-radius: 999px; padding: 9px 18px; font-family: inherit; font-size: 15px; font-weight: 800; box-shadow: inset 0 2px 4px rgba(16,0,76,0.28); transform: translateY(1px);">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#7370E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21v-1a8 8 0 0 1 16 0v1"></path></svg>
+            Individual
+          </button>
+          <button style="display: inline-flex; align-items: center; gap: 9px; border: none; cursor: pointer; background: #ffffff; color: #5A57A8; border-radius: 999px; padding: 9px 18px; font-family: inherit; font-size: 15px; font-weight: 700;" style-hover="background: #E4E0FB; color: #10004C;">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#5A57A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"></circle><path d="M2 20v-1a6 6 0 0 1 12 0v1"></path><path d="M16 5a3.5 3.5 0 0 1 0 7M22 20v-1a6 6 0 0 0-4-5.7"></path></svg>
+            Grupal
+          </button>
+        </div>
+        </div>
+
+        <!-- inputs row -->
+        <div style="display: flex; gap: 12px; align-items: stretch;">
+          <div style="flex: 1.4; position: relative; background: #ffffff; border-radius: 12px; display: flex; align-items: center; padding: 0 16px; min-height: 44px;">
+            <span style="color: #8a908d; font-size: 16px; font-weight: 500; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Menú de especialidades</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#8a908d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg>
+          </div>
+
+          <button style="display: inline-flex; align-items: center; gap: 9px; border: none; cursor: pointer; background: #7370E0; color: #ffffff; border-radius: 12px; padding: 0 30px; min-height: 44px; font-family: inherit; font-size: 17px; font-weight: 800;">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4-4"></path></svg>
+            Buscar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ILLUSTRATION PLACEHOLDER -->
+    <div style="position: relative; order: -1; flex: 0 0 480px; width: 480px; height: 420px; z-index: 1; margin-right: -70px;">
+      <div style="position: absolute; inset: 0; background: radial-gradient(closest-side, rgba(243,240,255,0.55), transparent 72%);"></div>
+      <div style="position: relative; width: 100%; height: 100%; border-radius: 18px; border: 1.5px dashed rgba(16,0,76,0.4); display: flex; align-items: center; justify-content: center; background-image: repeating-linear-gradient(135deg, rgba(16,0,76,0.06) 0 10px, rgba(16,0,76,0.02) 10px 20px);">
+        <span style="font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 13px; color: rgba(16,0,76,0.7); letter-spacing: 0.3px; text-align: center; padding: 0 20px;">illustration — group of doctors &amp; patients</span>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer style="max-width: 1400px; margin: 0 auto; padding: 16px 40px 32px; display: flex; flex-direction: column; align-items: center; gap: 14px;">
+    <!-- social media ribbon -->
+    <div style="display: flex; align-items: center; justify-content: center; gap: 16px;">
+      <a href="#" aria-label="Instagram" style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 999px; color: #10004C; text-decoration: none; transition: background 0.15s;" style-hover="background: rgba(16,0,76,0.08);">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#10004C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+          <circle cx="12" cy="12" r="4"></circle>
+          <circle cx="17.4" cy="6.6" r="1.1" fill="#10004C" stroke="none"></circle>
+        </svg>
+      </a>
+    </div>
+    <a href="#" style="color: rgba(16,0,76,0.6); text-decoration: none; font-size: 13px; font-weight: 400;">Lo que debes saber</a>
+  </footer>
+</div>
+</x-dc>
+</body>
+</html>
